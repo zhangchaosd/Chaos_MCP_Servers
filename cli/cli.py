@@ -466,7 +466,7 @@ def run_command(command: str) -> list:
     """Executes whitelisted CLI commands within allowed directories.
 
     Args:
-        command: Command to execute.
+        command: Command to execute. Such as cmake, make, or run a program.
 
     Returns:
         str: Command execute result.
